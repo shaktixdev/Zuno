@@ -1,41 +1,26 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Zuno Logo" width="96" />
+<img src="assets/hero-banner.png" alt="Zuno App Showcase" width="100%" />
 
 # Zuno
 
-**A sleek, ultra-fast movie, series & anime streaming app for Android.**
-
-[![Latest Release](https://img.shields.io/github/v/release/shaktixdev/Zuno?style=for-the-badge&color=A44CFA&labelColor=111015)](https://github.com/shaktixdev/Zuno/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/shaktixdev/Zuno/total?style=for-the-badge&color=761BE4&labelColor=111015)](https://github.com/shaktixdev/Zuno/releases)
-[![Platform](https://img.shields.io/badge/Android-APK-63D8AA?style=for-the-badge&logo=android&logoColor=white&labelColor=111015)](https://github.com/shaktixdev/Zuno/releases/latest)
-[![Developer](https://img.shields.io/badge/Made_by-Shakti_Mandal-F37ACD?style=for-the-badge&labelColor=111015)](https://github.com/Shaktixdev)
+**Fast, distraction-free movie, series & anime streaming for Android — with 8-stream offline downloads, multi-audio dubs, and vertical Short TV mode.**
 
 <br />
 
 <a href="https://github.com/shaktixdev/Zuno/releases/latest">
-  <img src="https://img.shields.io/badge/⬇_Download_Latest_APK-A44CFA?style=for-the-badge&logo=android&logoColor=white" height="40" alt="Download Latest APK" />
+  <img src="https://img.shields.io/badge/Download_APK-Latest_Release-A44CFA?style=for-the-badge&logo=android&logoColor=white&labelColor=111015" alt="Download APK" />
+</a>
+<a href="https://github.com/shaktixdev/Zuno/releases">
+  <img src="https://img.shields.io/github/v/release/shaktixdev/Zuno?style=for-the-badge&color=761BE4&labelColor=111015" alt="Release Version" />
+</a>
+<a href="https://github.com/shaktixdev/Zuno/releases">
+  <img src="https://img.shields.io/github/downloads/shaktixdev/Zuno/total?style=for-the-badge&color=63D8AA&labelColor=111015" alt="Downloads" />
+</a>
+<a href="https://github.com/Shaktixdev">
+  <img src="https://img.shields.io/badge/Made_by-Shakti_Mandal-F37ACD?style=for-the-badge&labelColor=111015" alt="Shakti Mandal" />
 </a>
 
-</div>
-
----
-
-## Screenshots
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><b>Home &amp; Discovery</b></td>
-    <td align="center"><b>Smart Search</b></td>
-    <td align="center"><b>Details &amp; Episodes</b></td>
-  </tr>
-  <tr>
-    <td><img src="assets/ss-home.png" width="240" alt="Zuno Home Screen" /></td>
-    <td><img src="assets/ss-search.jpg" width="240" alt="Zuno Search Screen" /></td>
-    <td><img src="assets/ss-detail.jpg" width="240" alt="Zuno Details Screen" /></td>
-  </tr>
-</table>
 </div>
 
 ---
@@ -79,9 +64,9 @@
 
 ## Installation
 
-1. Download the latest `zuno-v*.apk` from **[GitHub Releases](https://github.com/shaktixdev/Zuno/releases/latest)**.
-2. Open the APK on your Android device (allow *"Install from unknown sources"* if prompted).
-3. Launch **Zuno** and start watching — future updates can be checked directly from **Settings → Check for Updates**.
+1. Download `zuno-v*.apk` from **[Releases](https://github.com/shaktixdev/Zuno/releases/latest)**.
+2. Open the APK on your Android phone (enable *"Install from unknown sources"* if asked).
+3. Watch immediately — check **Settings → Check for Updates** anytime for new patches.
 
 ---
 
@@ -89,6 +74,6 @@
 
 **Made by [Shakti Mandal](https://github.com/Shaktixdev)**
 
-Love **Zuno**? Keep it alive — ⭐ **Star this repo on GitHub**!
+Love **Zuno**? Keep it alive — ⭐ **[Star this repo on GitHub](https://github.com/shaktixdev/Zuno)**!
 
 </div>
