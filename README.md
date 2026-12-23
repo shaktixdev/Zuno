@@ -40,17 +40,40 @@
 
 ---
 
-## Why Zuno?
+## Built Different
 
-| Feature | Details |
-| :--- | :--- |
-| **Cinematic Minimalism** | Full-bleed hero banners, 2:3 poster rails, and a distraction-free dark-violet UI |
-| **All-in-One Catalog** | Movies, TV Series, Anime, K-Dramas, Bollywood & Vertical Short TV |
-| **8-Connection Parallel Downloader** | Fast multi-chunk offline downloads with **Pause**, **Resume**, **Cancel** & per-episode controls |
-| **Immersive Video Player** | Quality picker, Multi-Audio Dubs, Subtitles, Speed (`0.5×–2.0×`), Aspect Ratio, Screen Lock & Swipe Gestures |
-| **Vertical Short TV Mode** | Portrait playback with TikTok-style **Swipe Up / Swipe Down** for next & previous episodes |
-| **Personal Library** | Continue Watching, Watchlist, Favorites, History & Offline Downloads |
-| **Safe by Default** | 18+ content filter (`Off` by default) + built-in **GitHub Releases** update checker |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 Artwork Leads. Chrome Stays Quiet.</h3>
+      No noisy dashboards or bloated menus. Full-bleed backdrops, crisp 2:3 posters, and a pitch-black plum canvas put the movie front and center.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ 8-Stream Turbo Downloads</h3>
+      Save movies or individual episodes offline at full speed with multi-chunk parallel downloads—pause, resume, or cancel anytime.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎧 Your Language. Your Pace.</h3>
+      Switch audio dubs mid-stream, toggle subtitles, adjust speed (<code>0.5×–2.0×</code>), lock the screen, or swipe edges for volume &amp; brightness.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Made for Vertical &amp; Widescreen</h3>
+      Movies and shows play in immersive landscape. Vertical Short TV flips to portrait—just swipe up or down for the next episode.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔖 Pick Up Right Where You Left Off</h3>
+      Continue Watching, Watchlist, Favorites, History, and Offline Downloads live in one clean tab—synced locally on your device.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Safe by Default. Self-Updating.</h3>
+      18+ content stays off unless you opt in, and <b>Check for Updates</b> pulls fresh APK releases straight from GitHub.
+    </td>
+  </tr>
+</table>
 
 ---
 
